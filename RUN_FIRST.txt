@@ -1,0 +1,20 @@
+HOW TO RUN THIS PROJECT
+
+1) Extract this ZIP.
+2) Open terminal inside the codeguard-ai folder where package.json exists.
+3) Run:
+   npm install
+   npx prisma generate
+   npm run dev
+
+4) Open:
+   http://localhost:3000
+
+Registration should work because this ZIP includes a safe local .env:
+DATABASE_URL="file:./dev.db"
+NEXTAUTH_SECRET="change-this-local-secret-123456789"
+NEXTAUTH_URL="http://localhost:3000"
+
+If registration still fails, run:
+   npx prisma db push
+   npm run dev
